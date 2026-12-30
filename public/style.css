@@ -37,6 +37,8 @@ padding:72px 18px 64px;text-align:center;border-bottom:2px solid var(--gold)}
 border-radius:6px;font-weight:600;font-size:.95rem;border:1px solid var(--gold)}
 .btn:hover{background:var(--goldhi);color:#1d1508}
 .btn.ghost{background:transparent;color:var(--cream);border:1px solid #6b5b3d}
+.band.paper .btn.ghost{color:var(--ink);border-color:#8a7a5c}
+.band.paper .lede{color:#57493a}
 .btn.ghost:hover{border-color:var(--gold);color:var(--goldhi)}
 .btn.line{background:transparent;color:var(--goldhi);border:1px dashed #6b5b3d}
 /* bands */
