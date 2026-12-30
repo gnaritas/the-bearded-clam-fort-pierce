@@ -1,0 +1,41 @@
+{
+ "source": "facebook-page",
+ "page_url": "https://www.facebook.com/profile.php?id=61596857393474",
+ "matched_name": "The Bearded Clam",
+ "harvested": "2026-12-30",
+ "note": "GBP listing carries 0 photos at harvest (shop opened days prior); FB album is the shop's own page. FOR LEASE placard photo excluded as stale foreign signage; painter-collage crops dropped as sub-150px sources.",
+ "photos": [
+  {
+   "file": "01-clam-linguine.jpg",
+   "bytes": 134585,
+   "w": 940,
+   "h": 580,
+   "sha256": "2f0e79cef2bf4861e82fcacc69461ab3a243a4438f293ad82addb9f90dc4d610",
+   "alt": "Plated clam linguine with fresh clams, herbs and cherry tomatoes \u2014 The Bearded Clam"
+  },
+  {
+   "file": "02-the-room.jpg",
+   "bytes": 15676,
+   "w": 372,
+   "h": 104,
+   "sha256": "73d5329353b381478840e52c26967b08de2ec05f46d9f3a0c521d7d1e4b3478f",
+   "alt": "The bar and dining room under construction at 2025 Seaway Drive"
+  },
+  {
+   "file": "03-the-mark.jpg",
+   "bytes": 133831,
+   "w": 685,
+   "h": 675,
+   "sha256": "50d776f3bbe3b4f7946b5fa151de2ef26ba550f61ab9eacc5a386a976a78e88f",
+   "alt": "The Bearded Clam mark \u2014 est. 2026, Fort Pierce FL (brand art from the restaurant's own page)"
+  },
+  {
+   "file": "04-steeped-sea-sauce.jpg",
+   "bytes": 57083,
+   "w": 414,
+   "h": 414,
+   "sha256": "84db9b02fd525d106542de6f53920741c2376f7151b6a4224ba1862933a1d809",
+   "alt": "Clams, tomatoes, basil and parmesan \u2014 the kitchen's starting point"
+  }
+ ]
+}

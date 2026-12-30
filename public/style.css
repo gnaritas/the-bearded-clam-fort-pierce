@@ -1,0 +1,94 @@
+/* The Bearded Clam — black/gold vintage-label identity (built 2026-12-30) */
+:root{
+--ink:#171310;--panel:#221b14;--gold:#c8962c;--goldhi:#e8c46a;--cream:#f3e6c8;
+--paper:#faf6ec;--line:#d8cdb8;--terra:#a8552f;--mut:#6f6355;
+--disp:"Palatino Linotype",Palatino,"Book Antiqua","URW Palladio L",Georgia,"Times New Roman",serif;
+--body:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--body);color:var(--ink);background:var(--paper);line-height:1.55}
+.skip{position:absolute;left:-9999px;top:0;background:var(--gold);color:var(--ink);padding:8px 14px;z-index:99}
+.skip:focus{left:8px}
+a{color:var(--terra)}
+a:hover{color:var(--gold)}
+/* header */
+.site{background:var(--ink);border-bottom:2px solid var(--gold);position:sticky;top:0;z-index:50}
+.bar{max-width:1060px;margin:0 auto;padding:12px 18px;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--cream)}
+.mark{width:34px;height:34px;color:var(--gold);display:inline-block}
+.mark svg{width:100%;height:100%}
+.word{font-family:var(--disp);font-size:1.15rem;letter-spacing:.04em;line-height:1.1}
+.word em{display:block;font-style:normal;font-size:.62rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
+nav{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin-left:auto}
+nav a{color:var(--cream);text-decoration:none;font-size:.86rem;letter-spacing:.03em}
+nav a.on{color:var(--goldhi)}
+nav a:hover{color:var(--goldhi)}
+nav .tel{border:1px solid var(--gold);border-radius:999px;padding:6px 12px;color:var(--goldhi)}
+/* hero */
+.hero{background:radial-gradient(1200px 500px at 70% -10%,#2c2317 0%,var(--ink) 60%);color:var(--cream);
+padding:72px 18px 64px;text-align:center;border-bottom:2px solid var(--gold)}
+.hero.slim{padding:52px 18px 46px}
+.kick{letter-spacing:.28em;text-transform:uppercase;font-size:.72rem;color:var(--gold);margin:0 0 14px}
+.hero h1{font-family:var(--disp);font-size:clamp(2.1rem,5.5vw,3.4rem);margin:0 0 14px;font-weight:600;letter-spacing:.01em}
+.lede{max-width:640px;margin:0 auto 22px;color:#e9dfc9}
+.cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-block;background:var(--gold);color:#1d1508;text-decoration:none;padding:11px 20px;
+border-radius:6px;font-weight:600;font-size:.95rem;border:1px solid var(--gold)}
+.btn:hover{background:var(--goldhi);color:#1d1508}
+.btn.ghost{background:transparent;color:var(--cream);border:1px solid #6b5b3d}
+.btn.ghost:hover{border-color:var(--gold);color:var(--goldhi)}
+.btn.line{background:transparent;color:var(--goldhi);border:1px dashed #6b5b3d}
+/* bands */
+.band{padding:44px 18px}
+.band h2{font-family:var(--disp);font-size:1.6rem;margin:0 auto 18px;max-width:1060px;font-weight:600}
+.band .lede,.band p{max-width:720px;margin-left:auto;margin-right:auto}
+.paper{background:var(--paper)}
+.band:not(.paper){background:var(--panel);color:var(--cream)}
+.band:not(.paper) h2{color:var(--goldhi)}
+.band:not(.paper) a{color:var(--goldhi)}
+/* dishes */
+.dishes{list-style:none;max-width:1060px;margin:0 auto;padding:0;display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.dishes li{background:#2a2216;border:1px solid #3a2f1e;border-radius:10px;padding:14px 16px}
+.band.paper .dishes li{background:#fff;border:1px solid var(--line)}
+.dishes strong{display:block;font-family:var(--disp);font-size:1.02rem}
+.dishes span{display:block;color:var(--mut);font-size:.86rem;margin-top:4px}
+.band:not(.paper) .dishes span{color:#b7a98d}
+.more{text-align:center;margin-top:20px}
+/* find us */
+.find{max-width:1060px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:start}
+.findtxt p{margin:0 0 10px}
+.fnap{font-weight:600}
+.fnap.big{font-size:1.05rem}
+.center{text-align:center}
+.mapbox iframe{width:100%;height:320px;border:1px solid var(--line);border-radius:10px;display:block}
+/* menu */
+.menuwrap{max-width:1060px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:26px}
+.mcol h3{font-family:var(--disp);font-size:1.1rem;border-bottom:2px solid var(--gold);padding-bottom:6px;margin:22px 0 10px}
+.mcol h3:first-child{margin-top:0}
+.mcol ul{list-style:none;margin:0;padding:0}
+.mcol li{padding:7px 0;border-bottom:1px dotted #c9bda3}
+.mcol li strong{font-weight:600}
+.mcol li span{display:block;color:var(--mut);font-size:.82rem}
+.fnote{color:var(--mut);font-size:.85rem}
+.ctafoot{text-align:center}
+/* hours */
+.hours{border-collapse:collapse;margin:0 auto 14px}
+.hours td{padding:8px 18px;border-bottom:1px solid var(--line)}
+.hours td:first-child{font-weight:600}
+/* forms */
+.form{max-width:560px;margin:0 auto;display:grid;gap:14px}
+.form label{display:grid;gap:6px;font-size:.9rem;font-weight:600}
+.form input,.form textarea{font:inherit;padding:10px 12px;border:1px solid #b9ab8d;border-radius:8px;background:#fff}
+.form input:focus,.form textarea:focus{outline:2px solid var(--gold)}
+.form .btn{justify-self:start}
+/* footer */
+.foot{background:var(--ink);color:var(--cream);border-top:2px solid var(--gold);padding:36px 18px;text-align:center}
+.fin{max-width:720px;margin:0 auto}
+.fname{font-family:var(--disp);font-size:1.2rem;margin:0 0 8px;color:var(--goldhi)}
+.fnap,.fhours{margin:0 0 6px;font-size:.9rem}
+.foot nav{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:14px 0}
+.floc{color:#9d8f74;font-size:.78rem;margin-top:14px}
+@media(max-width:700px){.find{grid-template-columns:1fr}nav{margin-left:0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
