@@ -53,6 +53,7 @@ function relayBrevo(subject, html, cb) {
 }
 
 http.createServer((req, res) => {
+  res.setHeader("x-robots-tag", "noindex, nofollow");
   const u = new URL(req.url, "http://" + (req.headers.host || "localhost"));
   const pathname = u.pathname;
   if (pathname === "/healthz") return send(res, 200, "application/json", JSON.stringify({ ok: true }));
